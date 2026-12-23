@@ -1,0 +1,5 @@
+anthropic>=2.23
+streamlit>=1.68
+pydantic>=2.14
+python-dotenv>=1.2
+Pillow

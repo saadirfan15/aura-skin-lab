@@ -1,0 +1,314 @@
+{
+  "analysis": {
+    "image_quality": "good",
+    "image_quality_note": "",
+    "is_face_visible": true,
+    "overall_score": 74,
+    "skin_type": "combination",
+    "skin_type_confidence": "medium",
+    "estimated_skin_age_range": "24-29",
+    "headline": "Healthy, resilient skin with a slightly oily T-zone and some mild post-acne marks on the cheeks.",
+    "metrics": {
+      "hydration": 68,
+      "oil_balance": 61,
+      "texture": 72,
+      "pores": 63,
+      "redness": 80,
+      "pigmentation": 66,
+      "clarity": 77,
+      "firmness": 88
+    },
+    "concerns": [
+      {
+        "name": "Post-acne marks",
+        "severity": "mild",
+        "area": "Cheeks",
+        "explanation": "Flat brown marks left after old breakouts (post-inflammatory hyperpigmentation). They fade with sun protection and brightening actives."
+      },
+      {
+        "name": "Enlarged pores",
+        "severity": "moderate",
+        "area": "Nose and inner cheeks",
+        "explanation": "Excess oil and congestion make pores look larger in the T-zone."
+      },
+      {
+        "name": "Mild dehydration",
+        "severity": "mild",
+        "area": "Forehead and cheeks",
+        "explanation": "Skin shows slight dullness that often comes from a weak moisture barrier rather than a lack of oil."
+      }
+    ],
+    "strengths": [
+      "Even, calm skin with very little redness",
+      "Good firmness and elasticity",
+      "Few active breakouts"
+    ],
+    "recommendations": [
+      {
+        "title": "Daily broad-spectrum SPF 50",
+        "detail": "Sun exposure darkens post-acne marks; reapply every 2-3 hours when outdoors.",
+        "priority": "high"
+      },
+      {
+        "title": "Add 5-10% niacinamide",
+        "detail": "Balances oil, refines the look of pores and fades marks; use morning or night.",
+        "priority": "high"
+      },
+      {
+        "title": "Exfoliate with BHA 2x a week",
+        "detail": "Salicylic acid clears inside pores; start twice weekly at night.",
+        "priority": "medium"
+      },
+      {
+        "title": "Hydrate with a light gel moisturizer",
+        "detail": "Look for glycerin, hyaluronic acid and ceramides to support the barrier.",
+        "priority": "medium"
+      }
+    ],
+    "hero_ingredients": [
+      {
+        "name": "Niacinamide",
+        "why": "Oil control, pore refinement and brightening."
+      },
+      {
+        "name": "Salicylic acid (BHA)",
+        "why": "Oil-soluble exfoliant that unclogs pores."
+      },
+      {
+        "name": "Azelaic acid",
+        "why": "Fades marks and calms; gentle enough for most skin."
+      },
+      {
+        "name": "Ceramides",
+        "why": "Rebuild the moisture barrier."
+      }
+    ],
+    "ingredients_to_avoid": [
+      {
+        "name": "Heavy oils (coconut oil)",
+        "why": "Highly comedogenic for an oily T-zone."
+      },
+      {
+        "name": "Harsh physical scrubs",
+        "why": "Can create micro-tears and worsen marks."
+      }
+    ],
+    "see_dermatologist": false,
+    "dermatologist_reason": ""
+  },
+  "routine": {
+    "title": "Clear & Even Glow Ritual",
+    "summary": "A balanced routine that controls T-zone oil while fading post-acne marks. Actives are introduced slowly and alternated to protect your barrier.",
+    "morning": [
+      {
+        "step": "Gentle cleanser",
+        "product_type": "Low-pH gel cleanser",
+        "key_ingredients": [
+          "Glycerin",
+          "Mild surfactants"
+        ],
+        "how_to": "Massage on damp skin for 30 seconds, rinse with lukewarm water.",
+        "why": "Removes overnight oil without stripping.",
+        "frequency": "Daily",
+        "budget_pick": "Any fragrance-free gentle gel cleanser"
+      },
+      {
+        "step": "Treatment serum",
+        "product_type": "Niacinamide serum",
+        "key_ingredients": [
+          "Niacinamide 5-10%",
+          "Zinc PCA"
+        ],
+        "how_to": "3-4 drops over the face, press in gently.",
+        "why": "Controls oil and fades marks.",
+        "frequency": "Daily",
+        "budget_pick": "Niacinamide 10% + Zinc 1% serum"
+      },
+      {
+        "step": "Moisturizer",
+        "product_type": "Lightweight gel-cream",
+        "key_ingredients": [
+          "Ceramides",
+          "Hyaluronic acid"
+        ],
+        "how_to": "A pea-sized amount over face and neck.",
+        "why": "Hydrates without heaviness.",
+        "frequency": "Daily",
+        "budget_pick": "Oil-free ceramide gel moisturizer"
+      },
+      {
+        "step": "Sunscreen",
+        "product_type": "Broad-spectrum SPF 50 PA++++",
+        "key_ingredients": [
+          "Modern UV filters"
+        ],
+        "how_to": "Two finger-lengths, last step; reapply outdoors.",
+        "why": "Prevents marks from darkening.",
+        "frequency": "Daily",
+        "budget_pick": "Lightweight matte-finish SPF 50 gel"
+      }
+    ],
+    "evening": [
+      {
+        "step": "Cleanse",
+        "product_type": "Same gentle gel cleanser",
+        "key_ingredients": [
+          "Glycerin"
+        ],
+        "how_to": "Double cleanse with micellar water first if wearing SPF/makeup.",
+        "why": "Clears sunscreen and pollution.",
+        "frequency": "Daily",
+        "budget_pick": "Micellar water + gel cleanser"
+      },
+      {
+        "step": "Exfoliant",
+        "product_type": "2% salicylic acid liquid",
+        "key_ingredients": [
+          "Salicylic acid 2%"
+        ],
+        "how_to": "Apply with fingertips on T-zone, wait 10 minutes.",
+        "why": "Unclogs pores and smooths texture.",
+        "frequency": "2x per week",
+        "budget_pick": "2% BHA leave-on exfoliant"
+      },
+      {
+        "step": "Brightening treatment",
+        "product_type": "Azelaic acid 10% cream",
+        "key_ingredients": [
+          "Azelaic acid"
+        ],
+        "how_to": "Thin layer on marks and cheeks on non-BHA nights.",
+        "why": "Fades post-acne marks gently.",
+        "frequency": "Alternate nights",
+        "budget_pick": "Azelaic acid 10% suspension"
+      },
+      {
+        "step": "Moisturizer",
+        "product_type": "Barrier cream",
+        "key_ingredients": [
+          "Ceramides",
+          "Panthenol"
+        ],
+        "how_to": "Seal everything in.",
+        "why": "Repairs the barrier overnight.",
+        "frequency": "Daily",
+        "budget_pick": "Ceramide barrier cream"
+      }
+    ],
+    "weekly": [
+      {
+        "step": "Clay mask",
+        "product_type": "Kaolin clay mask",
+        "key_ingredients": [
+          "Kaolin",
+          "Niacinamide"
+        ],
+        "how_to": "T-zone only, 10 minutes, rinse before it fully dries.",
+        "why": "Absorbs excess oil.",
+        "frequency": "1x per week",
+        "budget_pick": "Kaolin clay mask"
+      }
+    ],
+    "introduction_plan": [
+      {
+        "week": "Week 1-2",
+        "focus": "Cleanser, moisturizer and SPF only — let the skin settle."
+      },
+      {
+        "week": "Week 3-4",
+        "focus": "Add niacinamide every morning."
+      },
+      {
+        "week": "Week 5-6",
+        "focus": "Add BHA twice a week at night."
+      },
+      {
+        "week": "Week 7+",
+        "focus": "Add azelaic acid on alternate nights."
+      }
+    ],
+    "lifestyle_tips": [
+      "Sleep 7-8 hours; skin repairs overnight.",
+      "Change pillowcases twice a week.",
+      "Drink water through the day and limit high-sugar snacks.",
+      "Don't pick at spots — it deepens marks."
+    ],
+    "warnings": [
+      "Patch test each new product on the jaw for 48 hours.",
+      "Don't use BHA and azelaic acid on the same night at first.",
+      "Sunscreen is non-negotiable while using exfoliants."
+    ],
+    "expected_timeline": "Oil balance improves in 2-4 weeks; marks fade visibly in 8-12 weeks with consistent SPF."
+  },
+  "ingredients": {
+    "product_guess": "Hydrating face serum",
+    "suitability_score": 82,
+    "verdict": "good match",
+    "verdict_summary": "A lightweight, hydrating formula with proven barrier-friendly ingredients. The added fragrance is the only drawback for sensitive skin.",
+    "ingredients": [
+      {
+        "name": "Aqua",
+        "function": "Solvent",
+        "rating": "neutral",
+        "comedogenic": 0,
+        "note": "Base of the formula."
+      },
+      {
+        "name": "Glycerin",
+        "function": "Humectant",
+        "rating": "beneficial",
+        "comedogenic": 0,
+        "note": "Draws water into the skin."
+      },
+      {
+        "name": "Niacinamide",
+        "function": "Active / brightening",
+        "rating": "beneficial",
+        "comedogenic": 0,
+        "note": "Helps oil control and marks."
+      },
+      {
+        "name": "Sodium Hyaluronate",
+        "function": "Humectant",
+        "rating": "beneficial",
+        "comedogenic": 0,
+        "note": "Plumping hydration."
+      },
+      {
+        "name": "Panthenol",
+        "function": "Soothing",
+        "rating": "beneficial",
+        "comedogenic": 0,
+        "note": "Calms and supports the barrier."
+      },
+      {
+        "name": "Phenoxyethanol",
+        "function": "Preservative",
+        "rating": "neutral",
+        "comedogenic": 0,
+        "note": "Safe at standard levels."
+      },
+      {
+        "name": "Parfum",
+        "function": "Fragrance",
+        "rating": "caution",
+        "comedogenic": 0,
+        "note": "Possible irritant for sensitive skin."
+      }
+    ],
+    "highlights": [
+      "Hydrating and non-comedogenic",
+      "Contains niacinamide for oil control",
+      "Short, simple ingredient list"
+    ],
+    "flags": [
+      {
+        "label": "Contains fragrance",
+        "level": "warning"
+      }
+    ],
+    "conflicts": [],
+    "how_to_use": "After cleansing, morning and night, before moisturizer."
+  },
+  "chat_reply": "Thanks for asking! I'm running in **demo mode** right now, so this is a sample answer.\n\nHere's a simple, dermatologist-approved base routine:\n\n- **Morning:** gentle cleanser → niacinamide serum → light moisturizer → **SPF 50**\n- **Night:** cleanser → treatment (BHA 2x a week, or azelaic acid) → barrier cream\n\nA few golden rules:\n1. **Sunscreen every day** — it's the single best anti-ageing and anti-marks step.\n2. Introduce **one new active at a time**, two weeks apart.\n3. **Patch test** on your jawline for 48 hours.\n\nAdd your Claude API key in the `.env` file to unlock real, personalised AI consultations. 🌿"
+}

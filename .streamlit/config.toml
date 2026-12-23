@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#b8664d"
+backgroundColor = "#f6f1eb"
+secondaryBackgroundColor = "#fbf8f4"
+textColor = "#1e1915"
+borderColor = "#e9e1d7"
+baseRadius = "12px"
+font = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap"
+headingFont = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap"
+
+[server]
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
